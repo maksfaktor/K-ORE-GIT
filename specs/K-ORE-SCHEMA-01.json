@@ -1,0 +1,24 @@
+{
+    "k_ore_git_spec": "1.0-ALPHA",
+    "entity_type": "KNOWLEDGE_TROPHY",
+    "metadata": {
+        "source_id": "REPOS_ID_HASH",
+        "extraction_timestamp": "ISO_8601",
+        "refinement_level": "S3-FINAL"
+    },
+    "structure": {
+        "intent": "CORE_WHY_DESCRIPTION",
+        "architecture_map": "VISUAL_AND_LOGICAL_COMPONENTS",
+        "dependency_graph": "CRITICAL_LIBRARIES_AND_VERSION_RISKS",
+        "enrichment_score": {
+            "reasoning": "0-10",
+            "stability": "0-10",
+            "documentation_quality": "0-10"
+        }
+    },
+    "advisor_tags": [
+        "Sovereign",
+        "Drip-Nexus",
+        "Knowledge-Mine"
+    ]
+}
